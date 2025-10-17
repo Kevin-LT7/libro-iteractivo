@@ -1,0 +1,40 @@
+body
+{
+    background: linear-gradient(to right,black,rgb(114, 114, 114),black);
+    display: flex;
+    justify-content: center;
+}
+.contenedor
+{
+    background: linear-gradient(145deg,rgb(78, 0, 43),rgb(126, 6, 6),rgb(78, 0, 43));
+    width: 800px;
+    height: 700px;
+    border-radius: 15px;
+    text-align: center;
+}
+.img
+{
+    width: 500px;
+    border-radius: 20px;
+    opacity: 0.9;
+    box-shadow: 0 0 20px rgb(0, 0, 0,0.5);
+}
+p
+{
+    font-size: 25px;
+    color: rgb(201, 201, 201);
+    text-shadow: 0 0 15px rgb(0, 0, 0);
+}
+button
+{
+    font-size: 20px;
+    background: linear-gradient(160deg,rgb(141, 15, 120),rgb(153, 7, 7),rgb(141, 15, 120));
+}
+button:hover
+{
+    background: linear-gradient(160deg,rgb(184, 14, 156),rgb(192, 10, 10),rgb(184, 14, 156));
+}
+.img_principal
+{
+    padding: 20px;
+}

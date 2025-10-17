@@ -1,0 +1,30 @@
+body
+{
+    background: linear-gradient(to right,rgb(29, 29, 29),rgb(146, 146, 146),rgb(23, 23, 23) );
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.contenedor
+{
+    display: flex;
+    width: 900px;
+    height: 700px;
+    background: url(imagenes/casa.jpg);
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 15px rgb(0, 0, 0,0.8);
+    flex-direction: column;
+}
+p
+{
+    font-size: 25px;
+    color: rgb(203, 203, 203);
+    text-shadow: 0 0 10px white;
+    padding: 40px;
+}
+img
+{
+    width: 100px;
+}
